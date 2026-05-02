@@ -1,0 +1,32 @@
+name: bmi_calculator
+description: A new Flutter project for calculating Body Mass Index.
+
+# The following line prevents the package from being accidentally published to pub.dev.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Standard icons for iOS style
+  cupertino_icons: ^1.0.2
+
+  # Essential for the Male/Female icons shown in your screenshot
+  font_awesome_flutter: ^10.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  # Enables Material Design icons and styles
+  uses-material-design: true
+
+  # If you decide to add custom fonts or local images later,
+  # you would define them under this 'flutter' section.
